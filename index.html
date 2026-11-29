@@ -3,18 +3,18 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#11131a">
+  <meta name="theme-color" content="#ffffff">
   <meta name="description" content="Descargá Compás Studio Desktop para macOS y Windows. Abrí y editá tus tablaturas y practicá con pistas separadas.">
   <title>Compás Studio Desktop · Descargas</title>
   <link rel="icon" href="./assets/compas.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./styles.css?v=4">
+  <link rel="stylesheet" href="./styles.css?v=5">
   <script src="./downloads.js?v=3" defer></script>
 </head>
 <body>
   <header class="site-header shell" id="inicio">
     <a class="brand" href="#inicio" aria-label="Compás Studio Desktop, inicio">
       <img src="./assets/compas.svg" alt="" width="34" height="34">
-      <span>Compás Studio <small>Desktop</small></span>
+      Compás Studio
     </a>
     <nav aria-label="Navegación principal">
       <a href="#estudio">El estudio</a>
@@ -24,17 +24,11 @@
 
   <main class="shell">
     <section class="hero" aria-labelledby="product-title">
-      <div class="hero-intro">
-        <div class="hero-copy">
-          <h1 id="product-title">Tocá lo que <em>escuchás.</em></h1>
-          <p class="summary">Abrí tus tablaturas, practicá compás por compás y aislá el instrumento que querés escuchar.</p>
-        </div>
-
+      <div class="hero-copy">
+        <h1 id="product-title">Compás Studio <span>Desktop</span></h1>
+        <p class="summary">Abrí tus tablaturas, practicá a tu ritmo y aislá el instrumento que querés escuchar.</p>
         <div class="hero-downloads">
-          <header>
-            <h2>Descargá Compás</h2>
-            <p id="release-status" role="status"></p>
-          </header>
+          <p id="release-status" role="status"></p>
           <nav class="quick-downloads" id="quick-downloads" aria-label="Descargas directas">
             <a class="button button-primary" href="#instaladores">
               <svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#hi-arrow-down-tray"/></svg>
@@ -43,37 +37,24 @@
           </nav>
         </div>
       </div>
-
-      <a id="estudio" class="preview" href="./assets/compas-mezclador.webp" aria-label="Ampliar captura de Compás Studio">
-        <span class="preview-toolbar">
-          <span class="preview-title">
-            <svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#hi-adjustments-horizontal"/></svg>
-            Tablatura y mezclador
-          </span>
-          <span class="preview-enlarge">Ampliar captura <span aria-hidden="true">↗</span></span>
-        </span>
-        <img src="./assets/compas-mezclador.webp" width="1152" height="786" fetchpriority="high"
-          alt="Compás Studio con la tablatura Pulso en mi menor, el reproductor y el mezclador abierto con guitarra, bajo y piano.">
-      </a>
+      <img class="hero-photo" src="./assets/guitarra-compas.webp" alt="" width="960" height="720">
     </section>
 
-    <ul class="features" aria-label="Funciones de Compás Studio">
-      <li>
-        <svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#hi-musical-note"/></svg>
-        <h2>Tablaturas editables</h2>
-        <p>Abrí archivos Guitar Pro, elegí la pista y ajustá el arreglo.</p>
-      </li>
-      <li>
-        <svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#hi-play"/></svg>
-        <h2>Práctica por compases</h2>
-        <p>Bajá la velocidad y repetí en bucle el pasaje que estás aprendiendo.</p>
-      </li>
-      <li>
-        <svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#hi-adjustments-horizontal"/></svg>
-        <h2>Mezclador multipista</h2>
-        <p>Aislá un instrumento o silenciá su pista para tocar encima del acompañamiento.</p>
-      </li>
-    </ul>
+    <section id="estudio" class="studio-preview" aria-labelledby="studio-title">
+      <header class="studio-heading">
+        <div>
+          <h2 id="studio-title">Tablatura y mezclador</h2>
+          <p>Seguí la música compás por compás y ajustá cada pista.</p>
+        </div>
+        <a class="button button-secondary preview-enlarge" href="./assets/compas-mezclador.webp">
+          Ampliar captura <span aria-hidden="true">↗</span>
+        </a>
+      </header>
+      <a class="preview" href="./assets/compas-mezclador.webp" aria-label="Ver captura de Compás Studio a tamaño completo">
+        <img src="./assets/compas-mezclador.webp" width="1152" height="786"
+          alt="Compás Studio con la tablatura Pulso en mi menor y el mezclador abierto con guitarra, bajo y piano.">
+      </a>
+    </section>
 
     <section id="instaladores" class="downloads" aria-labelledby="download-title">
       <header class="downloads-header">
