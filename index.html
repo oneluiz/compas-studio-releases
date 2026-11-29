@@ -1,98 +1,122 @@
 <!doctype html>
 <html lang="es">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#ffffff">
-  <meta name="description" content="Descargá Compás Studio Desktop para macOS y Windows. Abrí y editá tus tablaturas y practicá con pistas separadas.">
-  <title>Compás Studio Desktop · Descargas</title>
-  <link rel="icon" href="./assets/compas.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./styles.css?v=5">
-  <script src="./downloads.js?v=3" defer></script>
-</head>
-<body>
-  <header class="site-header shell" id="inicio">
-    <a class="brand" href="#inicio" aria-label="Compás Studio Desktop, inicio">
-      <img src="./assets/compas.svg" alt="" width="34" height="34">
-      Compás Studio
-    </a>
-    <nav aria-label="Navegación principal">
-      <a href="#estudio">El estudio</a>
-      <a href="#instaladores">Descargas <span aria-hidden="true">↓</span></a>
-    </nav>
-  </header>
-
-  <main class="shell">
-    <section class="hero" aria-labelledby="product-title">
-      <div class="hero-copy">
-        <h1 id="product-title">Compás Studio <span>Desktop</span></h1>
-        <p class="summary">Abrí tus tablaturas, practicá a tu ritmo y aislá el instrumento que querés escuchar.</p>
-        <div class="hero-downloads">
-          <p id="release-status" role="status"></p>
-          <nav class="quick-downloads" id="quick-downloads" aria-label="Descargas directas">
-            <a class="button button-primary" href="#instaladores">
-              <svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#hi-arrow-down-tray"/></svg>
-              Ver instaladores
-            </a>
-          </nav>
-        </div>
-      </div>
-      <img class="hero-photo" src="./assets/guitarra-compas.webp" alt="" width="960" height="720">
-    </section>
-
-    <section id="estudio" class="studio-preview" aria-labelledby="studio-title">
-      <header class="studio-heading">
-        <div>
-          <h2 id="studio-title">Tablatura y mezclador</h2>
-          <p>Seguí la música compás por compás y ajustá cada pista.</p>
-        </div>
-        <a class="button button-secondary preview-enlarge" href="./assets/compas-mezclador.webp">
-          Ampliar captura <span aria-hidden="true">↗</span>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="description" content="Descargá Compás Studio Desktop para macOS y Windows. Editá tablaturas y practicá con pistas separadas." />
+    <title>Compás Studio Desktop · Descargas</title>
+    <link rel="icon" href="./assets/compas.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css?v=6" />
+    <script src="./downloads.js?v=6" defer></script>
+  </head>
+  <body>
+    <main>
+      <header class="site-header">
+        <a class="brand" href="#inicio" aria-label="Compás Studio Desktop, inicio">
+          <span class="brand-mark" aria-hidden="true">CS</span>
+          <span>COMPÁS STUDIO <i>DESKTOP</i></span>
         </a>
+        <div class="system-status"><b></b> APP DE ESCRITORIO</div>
+        <a class="header-link" href="#descargas">DESCARGAS <span aria-hidden="true">↘</span></a>
       </header>
-      <a class="preview" href="./assets/compas-mezclador.webp" aria-label="Ver captura de Compás Studio a tamaño completo">
-        <img src="./assets/compas-mezclador.webp" width="1152" height="786"
-          alt="Compás Studio con la tablatura Pulso en mi menor y el mezclador abierto con guitarra, bajo y piano.">
-      </a>
-    </section>
 
-    <section id="instaladores" class="downloads" aria-labelledby="download-title">
-      <header class="downloads-header">
-        <h2 id="download-title">Instaladores</h2>
-        <a class="history-link" href="https://github.com/oneluiz/compas-studio-releases/releases">
-          Ver todas las versiones
-          <svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#hi-arrow-right"/></svg>
-        </a>
-      </header>
-      <ul id="release-assets" class="platforms"></ul>
-      <template id="platform-template">
-        <li class="platform">
-          <header class="platform-header">
-            <span class="platform-icon">
-              <svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#hi-computer-desktop"/></svg>
-            </span>
-            <div>
-              <h3></h3>
-              <p class="platform-detail"></p>
+      <section class="hero" id="inicio" aria-roledescription="carrusel" aria-label="Módulos de Compás Studio">
+        <div class="slide-track">
+          <article class="hero-slide" aria-label="Módulo 1 de 2: Tablaturas">
+            <div class="hero-copy">
+              <p class="eyebrow">MÓDULO 01 / TABLATURAS</p>
+              <h1>TOCÁ CON<br /><em>TU TABLATURA.</em></h1>
+              <p>Abrí tu archivo Guitar Pro. Elegí una pista, bajá la velocidad y repetí el pasaje que estás aprendiendo.</p>
+              <div class="device-list"><span>GUITAR PRO</span><span>PARTITURA</span><span>BUCLE</span></div>
+              <nav class="quick-downloads" aria-label="Descargas directas">
+                <a class="hero-action" href="#descargas">OBTENER COMPÁS <b aria-hidden="true">↓</b></a>
+              </nav>
             </div>
-          </header>
-          <a class="button button-secondary">
-            <svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#hi-arrow-down-tray"/></svg>
-            <span class="download-label"></span>
-          </a>
-        </li>
+            <div class="signal-rack" aria-label="Flujo de práctica con tablatura">
+              <div class="rack-header"><span>EDITOR DE TABLATURAS</span><span>GUITAR PRO</span></div>
+              <div class="rack-module input"><small>01 / ABRÍ</small><strong>TABLATURA</strong><i aria-hidden="true">GP</i></div>
+              <div class="rack-route"><span></span><b>PISTAS</b><span></span></div>
+              <div class="rack-module ai"><small>02 / ELEGÍ</small><strong>GUITARRA<br />ELÉCTRICA</strong><i aria-hidden="true">TAB</i></div>
+              <div class="rack-route"><span></span><b>COMPASES</b><span></span></div>
+              <div class="rack-module output"><small>03 / PRACTICÁ</small><strong>REPRODUCCIÓN<br />EN BUCLE</strong><i aria-hidden="true">↻</i></div>
+              <div class="rack-footer"><span>TRASLADÁ EL CURSOR</span><span>AJUSTÁ EL TEMPO</span></div>
+            </div>
+          </article>
+          <article class="hero-slide" aria-label="Módulo 2 de 2: Mezclador" inert>
+            <div class="hero-copy">
+              <p class="eyebrow">MÓDULO 02 / MEZCLADOR</p>
+              <h2>AISLÁ.<br /><em>MEZCLÁ.</em><br />TOCÁ.</h2>
+              <p>Separá una grabación en pistas. Escuchá un instrumento solo o silencialo para tocar sobre el acompañamiento.</p>
+              <div class="device-list"><span>VOLUMEN</span><span>SOLO</span><span>SILENCIO</span></div>
+              <nav class="quick-downloads" aria-label="Descargas directas">
+                <a class="hero-action" href="#descargas">OBTENER COMPÁS <b aria-hidden="true">↓</b></a>
+              </nav>
+            </div>
+            <div class="signal-rack stem-rack" aria-label="Mezclador de pistas">
+              <div class="rack-header"><span>MEZCLADOR</span><span>PISTAS SEPARADAS</span></div>
+              <div class="rack-module stem vocal"><small>01 / PISTA</small><strong>VOZ</strong><i aria-hidden="true">V</i></div>
+              <div class="rack-module stem guitar"><small>02 / PISTA</small><strong>GUITARRA</strong><i aria-hidden="true">G</i></div>
+              <div class="rack-module stem drums"><small>03 / PISTA</small><strong>BATERÍA</strong><i aria-hidden="true">B</i></div>
+              <div class="rack-module stem bass"><small>04 / PISTA</small><strong>BAJO</strong><i aria-hidden="true">B</i></div>
+              <div class="rack-footer"><span>MEZCLÁ TU AUDIO</span><span>PRACTICÁ TU PISTA</span></div>
+            </div>
+          </article>
+        </div>
+        <div class="slide-controls" aria-label="Navegación de módulos">
+          <button type="button" class="slide-control active" data-slide="0" aria-current="true">01 <span>Tablaturas</span></button>
+          <button type="button" class="slide-control" data-slide="1" aria-current="false">02 <span>Mezclador</span></button>
+          <button type="button" class="slide-control slide-toggle">Pausar</button>
+        </div>
+      </section>
+
+      <section class="feature-grid" aria-label="Funciones de Compás Studio">
+        <article><span>01</span><h2>Abrí y editá<br />tus tablaturas.</h2><p>Importá un archivo Guitar Pro y elegí la pista que querés ver o editar.</p></article>
+        <article><span>02</span><h2>Practicá<br />compás por compás.</h2><p>Reducí la velocidad, repetí una sección y seguí el cursor sobre la tablatura.</p></article>
+        <article><span>03</span><h2>Escuchá cada<br />instrumento.</h2><p>Controlá el volumen, activá Solo o silenciá una pista en el mezclador.</p></article>
+      </section>
+
+      <section class="changes studio-view" id="estudio" aria-labelledby="studio-title">
+        <div><p class="eyebrow">VISTA DEL ESTUDIO</p><h2 id="studio-title">TABLATURA<br /><em>Y MEZCLADOR.</em></h2></div>
+        <a class="hero-action enlarge" href="./assets/compas-mezclador.webp">AMPLIAR CAPTURA <b aria-hidden="true">↗</b></a>
+        <a class="studio-image" href="./assets/compas-mezclador.webp" aria-label="Ver la captura de la tablatura y el mezclador a tamaño completo">
+          <img src="./assets/compas-mezclador.webp" width="1152" height="786" loading="lazy"
+            alt="Compás Studio con la tablatura Pulso en mi menor y el mezclador abierto con guitarra, bajo y piano." />
+        </a>
+      </section>
+
+      <section class="downloads" id="descargas" aria-labelledby="downloads-title">
+        <div class="download-heading">
+          <p class="eyebrow">INSTALADORES / DESKTOP</p>
+          <h2 id="downloads-title">ENTRÁ AL<br /><em>ESTUDIO.</em></h2>
+          <p>En Mac, abrí el DMG y mové Compás a Aplicaciones. En Windows, ejecutá el instalador.</p>
+          <p>Para separar grabaciones en pistas, configurá FFmpeg, FFprobe y Demucs.</p>
+          <a class="history-link" href="https://github.com/oneluiz/compas-studio-releases/releases">Ver todas las versiones <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="download-options">
+          <div id="release-assets"></div>
+          <div class="release-data">
+            <div><span>VERSIÓN</span><strong data-version role="status">Consultando…</strong></div>
+            <div><span>PUBLICADA</span><strong id="release-date">—</strong></div>
+            <div><span>PLATAFORMAS</span><strong>macOS / Windows</strong></div>
+          </div>
+        </div>
+      </section>
+      <template id="platform-template">
+        <a class="download-card">
+          <span class="platform-type"></span>
+          <strong class="platform-title"></strong>
+          <small class="platform-detail"></small>
+          <b aria-hidden="true">↓</b>
+        </a>
       </template>
-      <div class="install-help">
-        <div>
-          <h3>Instalación</h3>
-          <p>En Mac, abrí el DMG y mové Compás Studio a Aplicaciones. En Windows, ejecutá el instalador.</p>
-        </div>
-        <div>
-          <h3>Separación de audio</h3>
-          <p>Para separar una grabación en pistas, configurá FFmpeg, FFprobe y Demucs.</p>
-        </div>
-      </div>
-    </section>
-  </main>
-</body>
+      <template id="quick-template">
+        <a class="hero-action"><span></span><b aria-hidden="true">↓</b></a>
+      </template>
+    </main>
+    <footer><span>COMPÁS STUDIO / DESKTOP</span><span>TABLATURAS Y PRÁCTICA</span><span data-version></span></footer>
+  </body>
 </html>
