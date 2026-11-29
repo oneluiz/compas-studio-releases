@@ -6,8 +6,8 @@
   <meta name="description" content="Descargá Compás Studio Desktop para macOS y Windows. Tocá con tus tablaturas y practicá con pistas separadas.">
   <title>Compás Studio Desktop · Descargas</title>
   <link rel="icon" href="./assets/compas.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./styles.css?v=2">
-  <script src="./downloads.js" defer></script>
+  <link rel="stylesheet" href="./styles.css?v=3">
+  <script src="./downloads.js?v=3" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -28,15 +28,18 @@
       <div class="hero-copy">
         <h1 id="product-title">Compás Studio <span>Desktop</span></h1>
         <p class="summary">Abrí y editá tus tablaturas, seguí la música compás a compás y aislá el instrumento que querés practicar.</p>
-        <a class="button button-primary" href="#instaladores">
-          <svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#hi-arrow-down-tray"/></svg>
-          Ver instaladores
-        </a>
+        <nav class="quick-downloads" id="quick-downloads" aria-label="Descargas directas">
+          <a class="button button-primary" href="#instaladores">
+            <svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#hi-arrow-down-tray"/></svg>
+            Ver instaladores
+          </a>
+        </nav>
       </div>
 
       <a class="preview" href="./assets/compas-mezclador.webp" aria-label="Ampliar captura de Compás Studio">
         <img src="./assets/compas-mezclador.webp" width="1152" height="786" fetchpriority="high"
           alt="Compás Studio con la tablatura Pulso en mi menor, el reproductor y el mezclador abierto con guitarra, bajo y piano.">
+        <span class="button button-secondary preview-enlarge">Ampliar captura</span>
       </a>
     </section>
 
